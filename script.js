@@ -6,13 +6,13 @@ const array2D = [
 ];
 
 const flattenedArray = (array) => {
-  const result = [];
+  const outcome = [];
   for (i = 0; i < array.length; i++) {
     for (j = 0; j < array[i].length; j++) {
-      result.push(array[i][j]);
+      outcome.push(array[i][j]);
     }
   }
-  return result;
+  return outcome;
 };
 console.log(flattenedArray(array2D)); // Output: [1, 2, 3, 4, 5, 6, 7, 8, 9]
 
@@ -22,18 +22,18 @@ const array2 = [3, 4, 5];
 const array3 = [3, 4, 5, 6];
 
 const similar = (array1, array2, array3) => {
-  let result = [];
+  const outcome = [];
   for (let i = 0; i < array1.length; i++) {
     let element = array1[i];
     if (
       array2.includes(element) &&
       array3.includes(element) &&
-      !result.includes(element)
+      !outcome.includes(element)
     ) {
-      result.push(element);
+      outcome.push(element);
     }
   }
-  return result;
+  return outcome;
 };
 console.log(similar(array1, array2, array3)); // Output: [3, 4]
 
@@ -41,23 +41,23 @@ console.log(similar(array1, array2, array3)); // Output: [3, 4]
 const array = [1, 3, 2, 3, 4, 5, 4, 2, 5, 6];
 
 const uniqueNumberArray = (array) => {
-  const result = [];
+  const outcome = [];
   for (let i = 0; i < array.length; i++) {
-    if (!result.includes(array[i])) {
-      result.push(array[i]);
+    if (!outcome.includes(array[i])) {
+      outcome.push(array[i]);
     }
   }
-  return result;
+  return outcome;
 };
 console.log(uniqueNumberArray(array)); // Output: [1, 3, 2, 4, 5, 6]
 
 // 4. Write a JavaScript that accepts a string in kabeb case and returns the string in camel case.
 function kebabToCamel(str) {
   let words = str.split("-");
-  let result = words[0];
+  let outcome = words[0];
   for (let i = 1; i < words.length; i++) {
-    result += words[i][0].toUpperCase() + words[i].slice(1);
+    outcome += words[i][0].toUpperCase() + words[i].slice(1);
   }
-  return result;
+  return outcome;
 }
 console.log(kebabToCamel("hello-there"));
